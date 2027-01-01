@@ -103,6 +103,7 @@ return {
         python = { 'black' },
         sh = { 'shfmt' },
         c = { 'clang-format' },
+        go = { "goimports", "gofumpt" },
       },
     },
   },
